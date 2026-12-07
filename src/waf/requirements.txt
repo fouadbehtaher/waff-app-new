@@ -10,4 +10,4 @@ numpy==1.26.4
 aiosqlite==0.20.0
 redis[hiredis]>=5.0.0
 cryptography>=41.0.0
-scikit-learn>=1.4.0
+scikit-learn>=1.9.1
